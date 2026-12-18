@@ -17,7 +17,7 @@ let paradajz = {
 };
 
 let sargarepa = {
-    ime: "Mrkva",
+    ime: "Mrkvica",
     cena: 30,
     kolicina: 0,
     ukupno: 0
