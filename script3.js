@@ -3,7 +3,7 @@ let mesto = 0;
 
 //podaci o proizvodima
 let krompir = {
-    ime: "Krompir",
+    ime: "Krompiric",
     cena: 10,
     kolicina: 0,
     ukupno: 0
@@ -13,7 +13,7 @@ let paradajz = {
     ime: "Paradajz",
     cena: 20,
     kolicina: 0,
-    ukupno: 0
+    ukupno: 0 
 };
 
 let sargarepa = {
